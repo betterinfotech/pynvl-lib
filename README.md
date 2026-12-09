@@ -1,9 +1,9 @@
 # pynvl
 
-[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/betterinfotech/pynvl_project/blob/main/LICENSE)
-[![Tests](https://img.shields.io/badge/tests-pytest-blue)](https://github.com/betterinfotech/pynvl_project/actions)
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/betterinfotech/pynvl-lib/blob/main/LICENSE)
+[![Tests](https://img.shields.io/badge/tests-pytest-blue)](https://github.com/betterinfotech/pynvl-lib/actions)
 [![PyPI](https://img.shields.io/pypi/v/pynvl-lib.svg)](https://pypi.org/project/pynvl-lib/)
-[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-success)](https://betterinfotech.github.io/pynvl_project/)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-success)](https://betterinfotech.github.io/pynvl-lib/)
 
 `pynvl` is an actively maintained, open-source Python library for familiar
 data-handling operations inspired by Oracle SQL and PL/SQL. It provides small,
@@ -67,5 +67,5 @@ an Oracle Text implementation, and does not guarantee identical extraction
 output. It does not perform OCR, download URLs, or support legacy Office or
 password-protected documents.
 
-See the [full documentation](https://betterinfotech.github.io/pynvl_project/)
+See the [full documentation](https://betterinfotech.github.io/pynvl-lib/)
 for the public API, supported inputs, format behavior, and limitations.

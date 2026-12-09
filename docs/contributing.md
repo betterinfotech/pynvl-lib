@@ -9,7 +9,7 @@ This project is still early stage and contributions of all kinds are welcome.
 1. **Fork the repository**  
    Click the **Fork** button on GitHub and clone your fork.
    ```bash
-   git clone https://github.com/<your-username>/pynvl_project.git
+   git clone https://github.com/<your-username>/pynvl-lib.git
    cd pynvl
    ```
 

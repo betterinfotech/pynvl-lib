@@ -19,10 +19,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage   = "https://github.com/betterinfotech/pynvl_project"
-Source     = "https://github.com/betterinfotech/pynvl_project"
-Issues     = "https://github.com/betterinfotech/pynvl_project/issues"
-Changelog  = "https://github.com/betterinfotech/pynvl_project/releases"
+Homepage   = "https://github.com/betterinfotech/pynvl-lib"
+Source     = "https://github.com/betterinfotech/pynvl-lib"
+Issues     = "https://github.com/betterinfotech/pynvl-lib/issues"
+Changelog  = "https://github.com/betterinfotech/pynvl-lib/releases"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5", "mkdocs>=1.6", "mkdocs-material>=9.5"]
