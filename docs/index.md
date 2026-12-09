@@ -1,6 +1,6 @@
 # pynvl
 
-[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/betterinfotech/pynvl_project/blob/main/LICENSE)
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/betterinfotech/pynvl-lib/blob/main/LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/pynvl-lib.svg)](https://pypi.org/project/pynvl-lib/)
 
 `pynvl` is an actively maintained Python library that brings familiar,

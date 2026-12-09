@@ -14,7 +14,7 @@ try:
 except PackageNotFoundError:
     __version__ = "0.dev0"
 
-__url__ = "https://betterinfotech.github.io/pynvl_project/"
+__url__ = "https://betterinfotech.github.io/pynvl-lib/"
 
 # ---- Core re-exports (top-level import convenience) ----
 from .core import coalesce, decode, noneif, nvl, nvl2, sign
